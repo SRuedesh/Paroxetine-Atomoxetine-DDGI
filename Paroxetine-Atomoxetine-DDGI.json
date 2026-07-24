@@ -1978,6 +1978,7 @@
           ],
           "Processes": [
             {
+              "Name": "CYP3A4-Sauer 2004",
               "MoleculeName": "CYP3A4"
             },
             {
@@ -2313,6 +2314,7 @@
           ],
           "Processes": [
             {
+              "Name": "CYP3A4-Sauer 2004",
               "MoleculeName": "CYP3A4"
             },
             {
