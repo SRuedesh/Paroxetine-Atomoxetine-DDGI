@@ -1,5 +1,5 @@
 {
-  "Version": 79,
+  "Version": 80,
   "ExpressionProfiles": [
     {
       "Type": "Enzyme",
@@ -496,8 +496,7 @@
               "Name": "Reference pH",
               "Value": 7.4,
               "ValueOrigin": {
-                "Source": "Publication",
-                "Description": ""
+                "Source": "Publication"
               }
             }
           ]
@@ -509,7 +508,7 @@
           "Parameters": [
             {
               "Name": "Specific intestinal permeability (transcellular)",
-              "Value": 5.23e-05,
+              "Value": 5.23E-05,
               "Unit": "cm/min",
               "ValueOrigin": {
                 "Source": "ParameterIdentification",
@@ -538,12 +537,12 @@
           "Parameters": [
             {
               "Name": "In vitro Vmax for liver microsomes",
-              "Value": 115,
+              "Value": 115.0,
               "Unit": "pmol/min/mg mic. protein"
             },
             {
               "Name": "Content of CYP proteins in liver microsomes",
-              "Value": 10,
+              "Value": 10.0,
               "Unit": "pmol/mg mic. protein",
               "ValueOrigin": {
                 "Source": "Unknown"
@@ -578,12 +577,12 @@
           "Parameters": [
             {
               "Name": "In vitro Vmax for liver microsomes",
-              "Value": 0,
+              "Value": 0.0,
               "Unit": "pmol/min/mg mic. protein"
             },
             {
               "Name": "Content of CYP proteins in liver microsomes",
-              "Value": 10,
+              "Value": 10.0,
               "Unit": "pmol/mg mic. protein",
               "ValueOrigin": {
                 "Source": "Unknown"
@@ -608,7 +607,7 @@
           "Parameters": [
             {
               "Name": "GFR fraction",
-              "Value": 1,
+              "Value": 1.0,
               "ValueOrigin": {
                 "Source": "Other",
                 "Description": "Assumed"
@@ -623,12 +622,12 @@
           "Parameters": [
             {
               "Name": "In vitro Vmax for liver microsomes",
-              "Value": 0,
+              "Value": 0.0,
               "Unit": "pmol/min/mg mic. protein"
             },
             {
               "Name": "Content of CYP proteins in liver microsomes",
-              "Value": 10,
+              "Value": 10.0,
               "Unit": "pmol/mg mic. protein",
               "ValueOrigin": {
                 "Source": "Unknown"
@@ -646,7 +645,7 @@
             },
             {
               "Name": "kcat",
-              "Value": 102.25,
+              "Value": 103.82,
               "Unit": "1/min",
               "ValueOrigin": {
                 "Source": "ParameterIdentification",
@@ -663,12 +662,12 @@
           "Parameters": [
             {
               "Name": "In vitro Vmax for liver microsomes",
-              "Value": 0,
+              "Value": 0.0,
               "Unit": "pmol/min/mg mic. protein"
             },
             {
               "Name": "Content of CYP proteins in liver microsomes",
-              "Value": 10,
+              "Value": 10.0,
               "Unit": "pmol/mg mic. protein",
               "ValueOrigin": {
                 "Source": "Unknown"
@@ -686,7 +685,7 @@
             },
             {
               "Name": "kcat",
-              "Value": 16.87,
+              "Value": 16.79,
               "Unit": "1/min",
               "ValueOrigin": {
                 "Source": "Other",
@@ -703,12 +702,12 @@
           "Parameters": [
             {
               "Name": "In vitro Vmax for liver microsomes",
-              "Value": 0,
+              "Value": 0.0,
               "Unit": "pmol/min/mg mic. protein"
             },
             {
               "Name": "Content of CYP proteins in liver microsomes",
-              "Value": 10,
+              "Value": 10.0,
               "Unit": "pmol/mg mic. protein",
               "ValueOrigin": {
                 "Source": "Unknown"
@@ -726,7 +725,7 @@
             },
             {
               "Name": "kcat",
-              "Value": 53.68,
+              "Value": 53.44,
               "Unit": "1/min",
               "ValueOrigin": {
                 "Source": "Other",
@@ -743,12 +742,12 @@
           "Parameters": [
             {
               "Name": "In vitro Vmax for liver microsomes",
-              "Value": 97,
+              "Value": 97.0,
               "Unit": "pmol/min/mg mic. protein"
             },
             {
               "Name": "Content of CYP proteins in liver microsomes",
-              "Value": 19,
+              "Value": 19.0,
               "Unit": "pmol/mg mic. protein",
               "ValueOrigin": {
                 "Source": "Unknown"
@@ -756,7 +755,7 @@
             },
             {
               "Name": "Km",
-              "Value": 83,
+              "Value": 83.0,
               "Unit": "µmol/l",
               "ValueOrigin": {
                 "Source": "Publication",
@@ -783,12 +782,12 @@
           "Parameters": [
             {
               "Name": "In vitro Vmax for liver microsomes",
-              "Value": 0,
+              "Value": 0.0,
               "Unit": "pmol/min/mg mic. protein"
             },
             {
               "Name": "Content of CYP proteins in liver microsomes",
-              "Value": 10,
+              "Value": 10.0,
               "Unit": "pmol/mg mic. protein",
               "ValueOrigin": {
                 "Source": "Unknown"
@@ -955,7 +954,7 @@
           "Parameters": [
             {
               "Name": "Specific intestinal permeability (transcellular)",
-              "Value": 3.93e-05,
+              "Value": 3.93E-05,
               "Unit": "cm/min",
               "ValueOrigin": {
                 "Source": "ParameterIdentification",
@@ -1894,655 +1893,14 @@
   ],
   "Simulations": [
     {
-      "Name": "Belle 2002 - Atomoxetine - po, 20 mg, bid n=22",
-      "Model": "4Comp",
-      "ObservedData": [
-        "Belle 2002 - Atomoxetine - po, 20 mg, bid"
-      ],
-      "Solver": {
-        "AbsTol": 1e-15,
-        "RelTol": 1e-10
-      },
-      "OutputSchema": [
-        {
-          "Parameters": [
-            {
-              "Name": "Start time",
-              "Value": 0.0,
-              "Unit": "h",
-              "ValueOrigin": {
-                "Source": "Unknown"
-              }
-            },
-            {
-              "Name": "End time",
-              "Value": 198.0,
-              "Unit": "h",
-              "ValueOrigin": {
-                "Source": "Unknown"
-              }
-            },
-            {
-              "Name": "Resolution",
-              "Value": 20.0,
-              "Unit": "pts/h",
-              "ValueOrigin": {
-                "Source": "Unknown"
-              }
-            }
-          ]
-        }
-      ],
-      "Parameters": [
-        {
-          "Path": "Applications|Belle 2002 - Atomoxetine - po, 20 mg, bid, 9 doses (Control)|Atomoxetine (Weibull, Strattera Lilly)|Application_1|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        },
-        {
-          "Path": "Applications|Belle 2002 - Atomoxetine - po, 20 mg, bid, 9 doses (Control)|Atomoxetine (Weibull, Strattera Lilly)|Application_2|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        },
-        {
-          "Path": "Applications|Belle 2002 - Atomoxetine - po, 20 mg, bid, 9 doses (Control)|Atomoxetine (Weibull, Strattera Lilly)|Application_3|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        },
-        {
-          "Path": "Applications|Belle 2002 - Atomoxetine - po, 20 mg, bid, 9 doses (Control)|Atomoxetine (Weibull, Strattera Lilly)|Application_4|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        },
-        {
-          "Path": "Applications|Belle 2002 - Atomoxetine - po, 20 mg, bid, 9 doses (Control)|Atomoxetine (Weibull, Strattera Lilly)|Application_5|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        },
-        {
-          "Path": "Applications|Belle 2002 - Atomoxetine - po, 20 mg, bid, 9 doses (Control)|Atomoxetine (Weibull, Strattera Lilly)|Application_6|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        },
-        {
-          "Path": "Applications|Belle 2002 - Atomoxetine - po, 20 mg, bid, 9 doses (Control)|Atomoxetine (Weibull, Strattera Lilly)|Application_7|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        },
-        {
-          "Path": "Applications|Belle 2002 - Atomoxetine - po, 20 mg, bid, 9 doses (Control)|Atomoxetine (Weibull, Strattera Lilly)|Application_8|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        },
-        {
-          "Path": "Applications|Belle 2002 - Atomoxetine - po, 20 mg, bid, 9 doses (Control)|Atomoxetine (Weibull, Strattera Lilly)|Application_9|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        }
-      ],
-      "OutputSelections": [
-        "Organism|PeripheralVenousBlood|Atomoxetine|Plasma (Peripheral Venous Blood)"
-      ],
-      "Individual": "Belle 2002, n=22",
-      "Compounds": [
-        {
-          "Name": "Atomoxetine",
-          "CalculationMethods": [
-            "Cellular partition coefficient method - Berezhkovskiy",
-            "Cellular permeability - PK-Sim Standard"
-          ],
-          "Alternatives": [
-            {
-              "AlternativeName": "LogP",
-              "GroupName": "COMPOUND_LIPOPHILICITY"
-            },
-            {
-              "AlternativeName": "Measurement",
-              "GroupName": "COMPOUND_FRACTION_UNBOUND"
-            },
-            {
-              "AlternativeName": "Optimized",
-              "GroupName": "COMPOUND_INTESTINAL_PERMEABILITY"
-            }
-          ],
-          "Processes": [
-            {
-              "Name": "CYP3A4-Sauer 2004",
-              "MoleculeName": "CYP3A4"
-            },
-            {
-              "Name": "CYP2D6-Ring 2001 (4-hydroxylation)",
-              "MoleculeName": "CYP2D6"
-            },
-            {
-              "Name": "CYP2C19-Ring 2002",
-              "MoleculeName": "CYP2C19"
-            },
-            {
-              "Name": "Glomerular Filtration-Assumed",
-              "SystemicProcessType": "GFR"
-            }
-          ],
-          "Protocol": {
-            "Name": "Belle 2002 - Atomoxetine - po, 20 mg, bid, 9 doses (Control)",
-            "Formulations": [
-              {
-                "Name": "Atomoxetine (Weibull, Strattera Lilly)",
-                "Key": "Formulation"
-              }
-            ]
-          }
-        }
-      ],
-      "HasResults": true,
-      "IndividualAnalyses": [
-        {
-          "Axes": [
-            {
-              "Unit": "h",
-              "Dimension": "Time",
-              "Type": "X",
-              "GridLines": false,
-              "Visible": true,
-              "DefaultColor": "#FFFFFF",
-              "DefaultLineStyle": "None",
-              "Scaling": "Linear",
-              "NumberMode": "Normal"
-            },
-            {
-              "Unit": "ng/ml",
-              "Dimension": "Concentration (molar)",
-              "Type": "Y",
-              "GridLines": false,
-              "Visible": true,
-              "DefaultColor": "#FFFFFF",
-              "DefaultLineStyle": "Solid",
-              "Scaling": "Linear",
-              "NumberMode": "Normal"
-            }
-          ],
-          "Curves": [
-            {
-              "Name": "Atomoxetine-Peripheral Venous Blood-Plasma-Concentration",
-              "X": "Time",
-              "Y": "Belle 2002 - Atomoxetine - po, 20 mg, bid n=22|Organism|PeripheralVenousBlood|Atomoxetine|Plasma (Peripheral Venous Blood)",
-              "CurveOptions": {
-                "Color": "#FF0000",
-                "LegendIndex": 3
-              }
-            },
-            {
-              "Name": "Belle 2002_ATX_Control-Atomoxetine-Peripheral Venous Blood-Plasma-Measurement",
-              "X": "Belle 2002 - Atomoxetine - po, 20 mg, bid|Time",
-              "Y": "Belle 2002 - Atomoxetine - po, 20 mg, bid|ObservedData|Peripheral Venous Blood|Plasma|Atomoxetine|Measurement",
-              "CurveOptions": {
-                "Color": "#FF0000",
-                "LegendIndex": 4,
-                "LineStyle": "None",
-                "Symbol": "Circle"
-              }
-            }
-          ],
-          "Name": "Time Profile Analysis",
-          "FontAndSize": {
-            "Fonts": {
-              "AxisSize": 10,
-              "LegendSize": 8,
-              "TitleSize": 16,
-              "DescriptionSize": 12,
-              "OriginSize": 8,
-              "FontFamilyName": "Microsoft Sans Serif",
-              "WatermarkSize": 32
-            }
-          },
-          "Settings": {
-            "SideMarginsEnabled": true,
-            "LegendPosition": "None",
-            "BackColor": "#00FFFFFF",
-            "DiagramBackColor": "#FFFFFF"
-          },
-          "OriginText": "Paroxetine-Atomoxetine-DDI\nBelle 2002 - Atomoxetine - po, 20 mg, bid n=22\n2024-04-24 14:54"
-        }
-      ],
-      "Interactions": [
-        {
-          "Name": "CYP3A4-Sauer 2004",
-          "MoleculeName": "CYP3A4",
-          "CompoundName": "Atomoxetine"
-        },
-        {
-          "Name": "CYP2D6-Sauer 2004",
-          "MoleculeName": "CYP2D6",
-          "CompoundName": "Atomoxetine"
-        }
-      ]
-    },
-    {
-      "Name": "Belle 2002 - DDI - Paroxetine-Atomoxetine - po, 20 mg, bid n=22",
-      "Model": "4Comp",
-      "ObservedData": [
-        "Belle 2002 - Paroxetine - po, 20 mg, qd",
-        "Belle 2002 - DDI - Paroxetine-Atomoxetine - po, 20 mg, bid"
-      ],
-      "Solver": {
-        "AbsTol": 1e-15,
-        "RelTol": 1e-10
-      },
-      "OutputSchema": [
-        {
-          "Parameters": [
-            {
-              "Name": "Start time",
-              "Value": 0.0,
-              "Unit": "h",
-              "ValueOrigin": {
-                "Source": "Unknown"
-              }
-            },
-            {
-              "Name": "End time",
-              "Value": 492.0,
-              "Unit": "h",
-              "ValueOrigin": {
-                "Source": "Unknown"
-              }
-            },
-            {
-              "Name": "Resolution",
-              "Value": 20.0,
-              "Unit": "pts/h",
-              "ValueOrigin": {
-                "Source": "Unknown"
-              }
-            }
-          ]
-        }
-      ],
-      "Parameters": [
-        {
-          "Path": "Applications|Belle 2002 - Atomoxetine - po, 20 mg, bid, days 12-17|Atomoxetine (Weibull, Strattera Lilly)|Application_1|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        },
-        {
-          "Path": "Applications|Belle 2002 - Atomoxetine - po, 20 mg, bid, days 12-17|Atomoxetine (Weibull, Strattera Lilly)|Application_10|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        },
-        {
-          "Path": "Applications|Belle 2002 - Atomoxetine - po, 20 mg, bid, days 12-17|Atomoxetine (Weibull, Strattera Lilly)|Application_11|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        },
-        {
-          "Path": "Applications|Belle 2002 - Atomoxetine - po, 20 mg, bid, days 12-17|Atomoxetine (Weibull, Strattera Lilly)|Application_2|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        },
-        {
-          "Path": "Applications|Belle 2002 - Atomoxetine - po, 20 mg, bid, days 12-17|Atomoxetine (Weibull, Strattera Lilly)|Application_3|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        },
-        {
-          "Path": "Applications|Belle 2002 - Atomoxetine - po, 20 mg, bid, days 12-17|Atomoxetine (Weibull, Strattera Lilly)|Application_4|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        },
-        {
-          "Path": "Applications|Belle 2002 - Atomoxetine - po, 20 mg, bid, days 12-17|Atomoxetine (Weibull, Strattera Lilly)|Application_5|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        },
-        {
-          "Path": "Applications|Belle 2002 - Atomoxetine - po, 20 mg, bid, days 12-17|Atomoxetine (Weibull, Strattera Lilly)|Application_6|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        },
-        {
-          "Path": "Applications|Belle 2002 - Atomoxetine - po, 20 mg, bid, days 12-17|Atomoxetine (Weibull, Strattera Lilly)|Application_7|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        },
-        {
-          "Path": "Applications|Belle 2002 - Atomoxetine - po, 20 mg, bid, days 12-17|Atomoxetine (Weibull, Strattera Lilly)|Application_8|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        },
-        {
-          "Path": "Applications|Belle 2002 - Atomoxetine - po, 20 mg, bid, days 12-17|Atomoxetine (Weibull, Strattera Lilly)|Application_9|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        },
-        {
-          "Path": "Applications|Belle 2002 - Paroxetine - po, 20 mg, qd, 17 days|solution|Application_1|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        },
-        {
-          "Path": "Applications|Belle 2002 - Paroxetine - po, 20 mg, qd, 17 days|solution|Application_10|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        },
-        {
-          "Path": "Applications|Belle 2002 - Paroxetine - po, 20 mg, qd, 17 days|solution|Application_11|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        },
-        {
-          "Path": "Applications|Belle 2002 - Paroxetine - po, 20 mg, qd, 17 days|solution|Application_12|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        },
-        {
-          "Path": "Applications|Belle 2002 - Paroxetine - po, 20 mg, qd, 17 days|solution|Application_13|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        },
-        {
-          "Path": "Applications|Belle 2002 - Paroxetine - po, 20 mg, qd, 17 days|solution|Application_14|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        },
-        {
-          "Path": "Applications|Belle 2002 - Paroxetine - po, 20 mg, qd, 17 days|solution|Application_15|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        },
-        {
-          "Path": "Applications|Belle 2002 - Paroxetine - po, 20 mg, qd, 17 days|solution|Application_16|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        },
-        {
-          "Path": "Applications|Belle 2002 - Paroxetine - po, 20 mg, qd, 17 days|solution|Application_17|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        },
-        {
-          "Path": "Applications|Belle 2002 - Paroxetine - po, 20 mg, qd, 17 days|solution|Application_2|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        },
-        {
-          "Path": "Applications|Belle 2002 - Paroxetine - po, 20 mg, qd, 17 days|solution|Application_3|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        },
-        {
-          "Path": "Applications|Belle 2002 - Paroxetine - po, 20 mg, qd, 17 days|solution|Application_4|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        },
-        {
-          "Path": "Applications|Belle 2002 - Paroxetine - po, 20 mg, qd, 17 days|solution|Application_5|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        },
-        {
-          "Path": "Applications|Belle 2002 - Paroxetine - po, 20 mg, qd, 17 days|solution|Application_6|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        },
-        {
-          "Path": "Applications|Belle 2002 - Paroxetine - po, 20 mg, qd, 17 days|solution|Application_7|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        },
-        {
-          "Path": "Applications|Belle 2002 - Paroxetine - po, 20 mg, qd, 17 days|solution|Application_8|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        },
-        {
-          "Path": "Applications|Belle 2002 - Paroxetine - po, 20 mg, qd, 17 days|solution|Application_9|ProtocolSchemaItem|Volume of water/body weight",
-          "Value": 3.5,
-          "Unit": "ml/kg"
-        },
-        {
-          "Path": "Undefined Liver|Reference concentration",
-          "Value": 1.0,
-          "Unit": "µmol/l"
-        },
-        {
-          "Path": "Undefined Liver|t1/2 (intestine)",
-          "Value": 1380.0,
-          "Unit": "min"
-        },
-        {
-          "Path": "Undefined Liver|t1/2 (liver)",
-          "Value": 2160.0,
-          "Unit": "min"
-        }
-      ],
-      "OutputSelections": [
-        "Organism|PeripheralVenousBlood|Atomoxetine|Plasma (Peripheral Venous Blood)",
-        "Organism|PeripheralVenousBlood|Paroxetine|Plasma (Peripheral Venous Blood)"
-      ],
-      "Individual": "Belle 2002, n=22",
-      "Compounds": [
-        {
-          "Name": "Atomoxetine",
-          "CalculationMethods": [
-            "Cellular partition coefficient method - Berezhkovskiy",
-            "Cellular permeability - PK-Sim Standard"
-          ],
-          "Alternatives": [
-            {
-              "AlternativeName": "LogP",
-              "GroupName": "COMPOUND_LIPOPHILICITY"
-            },
-            {
-              "AlternativeName": "Measurement",
-              "GroupName": "COMPOUND_FRACTION_UNBOUND"
-            },
-            {
-              "AlternativeName": "Optimized",
-              "GroupName": "COMPOUND_INTESTINAL_PERMEABILITY"
-            }
-          ],
-          "Processes": [
-            {
-              "Name": "CYP3A4-Sauer 2004",
-              "MoleculeName": "CYP3A4"
-            },
-            {
-              "Name": "CYP2D6-Ring 2001 (4-hydroxylation)",
-              "MoleculeName": "CYP2D6"
-            },
-            {
-              "Name": "CYP2C19-Ring 2002",
-              "MoleculeName": "CYP2C19"
-            },
-            {
-              "Name": "Glomerular Filtration-Assumed",
-              "SystemicProcessType": "GFR"
-            }
-          ],
-          "Protocol": {
-            "Name": "Belle 2002 - Atomoxetine - po, 20 mg, bid, days 12-17",
-            "Formulations": [
-              {
-                "Name": "Atomoxetine (Weibull, Strattera Lilly)",
-                "Key": "Formulation"
-              }
-            ]
-          }
-        },
-        {
-          "Name": "Paroxetine",
-          "CalculationMethods": [
-            "Cellular partition coefficient method - Rodgers and Rowland",
-            "Cellular permeability - PK-Sim Standard"
-          ],
-          "Alternatives": [
-            {
-              "AlternativeName": "optimized",
-              "GroupName": "COMPOUND_LIPOPHILICITY"
-            },
-            {
-              "AlternativeName": "Optimized",
-              "GroupName": "COMPOUND_INTESTINAL_PERMEABILITY"
-            }
-          ],
-          "Processes": [
-            {
-              "Name": "CYP3A4-Jornil 2010",
-              "MoleculeName": "CYP3A4"
-            },
-            {
-              "Name": "CYP2D6-Jornil 2010",
-              "MoleculeName": "CYP2D6"
-            },
-            {
-              "MoleculeName": "CYP2C19"
-            },
-            {
-              "Name": "Total Hepatic Clearance-Assumption",
-              "SystemicProcessType": "Hepatic"
-            },
-            {
-              "Name": "Glomerular Filtration-Assumption",
-              "SystemicProcessType": "GFR"
-            }
-          ],
-          "Protocol": {
-            "Name": "Belle 2002 - Paroxetine - po, 20 mg, qd, 17 days",
-            "Formulations": [
-              {
-                "Name": "solution",
-                "Key": "Formulation"
-              }
-            ]
-          }
-        }
-      ],
-      "HasResults": true,
-      "IndividualAnalyses": [
-        {
-          "Axes": [
-            {
-              "Unit": "h",
-              "Dimension": "Time",
-              "Type": "X",
-              "GridLines": false,
-              "Visible": true,
-              "Min": 181.6248,
-              "Max": 326.8294,
-              "DefaultColor": "#FFFFFF",
-              "DefaultLineStyle": "None",
-              "Scaling": "Linear",
-              "NumberMode": "Normal"
-            },
-            {
-              "Unit": "ng/ml",
-              "Dimension": "Concentration (molar)",
-              "Type": "Y",
-              "GridLines": false,
-              "Visible": true,
-              "Min": -35.2321,
-              "Max": 98.33773,
-              "DefaultColor": "#FFFFFF",
-              "DefaultLineStyle": "Solid",
-              "Scaling": "Linear",
-              "NumberMode": "Normal"
-            }
-          ],
-          "Curves": [
-            {
-              "Name": "Atomoxetine-Peripheral Venous Blood-Plasma-Concentration",
-              "X": "Time",
-              "Y": "Belle 2002 - DDI - Paroxetine-Atomoxetine - po, 20 mg, bid n=22|Organism|PeripheralVenousBlood|Atomoxetine|Plasma (Peripheral Venous Blood)",
-              "CurveOptions": {
-                "Color": "#FF0000",
-                "LegendIndex": 4
-              }
-            },
-            {
-              "Name": "Paroxetine-Peripheral Venous Blood-Plasma-Concentration",
-              "X": "Time",
-              "Y": "Belle 2002 - DDI - Paroxetine-Atomoxetine - po, 20 mg, bid n=22|Organism|PeripheralVenousBlood|Paroxetine|Plasma (Peripheral Venous Blood)",
-              "CurveOptions": {
-                "Color": "#0000FF",
-                "LegendIndex": 2
-              }
-            },
-            {
-              "Name": "Belle 2002_Paroxetine-Paroxetine-Peripheral Venous Blood-Plasma-Measurement",
-              "X": "Belle 2002 - Paroxetine - po, 20 mg, qd|Time",
-              "Y": "Belle 2002 - Paroxetine - po, 20 mg, qd|ObservedData|Peripheral Venous Blood|Plasma|Paroxetine|Measurement",
-              "CurveOptions": {
-                "Color": "#0000FF",
-                "LegendIndex": 6,
-                "LineStyle": "None",
-                "Symbol": "Circle"
-              }
-            },
-            {
-              "Name": "Belle 2002_ATX_PAR_DDI-Atomoxetine-Peripheral Venous Blood-Plasma-Measurement",
-              "X": "Belle 2002 - DDI - Paroxetine-Atomoxetine - po, 20 mg, bid|Time",
-              "Y": "Belle 2002 - DDI - Paroxetine-Atomoxetine - po, 20 mg, bid|ObservedData|Peripheral Venous Blood|Plasma|Atomoxetine|Measurement",
-              "CurveOptions": {
-                "Color": "#FF0000",
-                "LegendIndex": 5,
-                "LineStyle": "None",
-                "Symbol": "Circle"
-              }
-            }
-          ],
-          "Name": "Time Profile Analysis",
-          "FontAndSize": {
-            "Fonts": {
-              "AxisSize": 10,
-              "LegendSize": 8,
-              "TitleSize": 16,
-              "DescriptionSize": 12,
-              "OriginSize": 8,
-              "FontFamilyName": "Microsoft Sans Serif",
-              "WatermarkSize": 32
-            }
-          },
-          "Settings": {
-            "SideMarginsEnabled": true,
-            "LegendPosition": "None",
-            "BackColor": "#00FFFFFF",
-            "DiagramBackColor": "#FFFFFF"
-          },
-          "OriginText": "Paroxetine-Atomoxetine-DDI\nBelle 2002 - DDI - Paroxetine-Atomoxetine - po, 20 mg, bid n=22\n2024-04-24 14:58"
-        }
-      ],
-      "Interactions": [
-        {
-          "Name": "CYP2D6-Sauer 2004",
-          "MoleculeName": "CYP2D6",
-          "CompoundName": "Atomoxetine"
-        },
-        {
-          "Name": "CYP3A4-Obach 2007",
-          "MoleculeName": "CYP3A4",
-          "CompoundName": "Paroxetine"
-        },
-        {
-          "Name": "CYP2D6-Obach, 2007",
-          "MoleculeName": "CYP2D6",
-          "CompoundName": "Paroxetine"
-        },
-        {
-          "Name": "CYP3A4-Sauer 2004",
-          "MoleculeName": "CYP3A4",
-          "CompoundName": "Atomoxetine"
-        }
-      ]
-    },
-    {
       "Name": "Jung 2020 WT_WT - Atomoxetine - po, 20 mg, sd n=10",
       "Model": "4Comp",
       "ObservedData": [
         "Jung 2020 WT_WT - Atomoxetine - po, 20 mg, sd"
       ],
       "Solver": {
-        "AbsTol": 1e-15,
-        "RelTol": 1e-10
+        "AbsTol": 1E-15,
+        "RelTol": 1E-10
       },
       "OutputSchema": [
         {
@@ -2576,7 +1934,7 @@
       ],
       "Parameters": [
         {
-          "Path": "Applications|Atomoxetine - po, 20 mg, sd|Atomoxetine (Weibull, Strattera Lilly)|Application_1|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Atomoxetine - po, 20 mg, sd|Atomoxetine (Weibull, Strattera Lilly)|Application_1|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         }
@@ -2724,8 +2082,8 @@
         "Jung 2020 WT_10 - Atomoxetine - po, 20 mg, sd"
       ],
       "Solver": {
-        "AbsTol": 1e-15,
-        "RelTol": 1e-10
+        "AbsTol": 1E-15,
+        "RelTol": 1E-10
       },
       "OutputSchema": [
         {
@@ -2759,7 +2117,7 @@
       ],
       "Parameters": [
         {
-          "Path": "Applications|Atomoxetine - po, 20 mg, sd|Atomoxetine (Weibull, Strattera Lilly)|Application_1|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Atomoxetine - po, 20 mg, sd|Atomoxetine (Weibull, Strattera Lilly)|Application_1|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         }
@@ -2907,8 +2265,8 @@
         "Jung 2020 10_10 - Atomoxetine - po, 20 mg, sd"
       ],
       "Solver": {
-        "AbsTol": 1e-15,
-        "RelTol": 1e-10
+        "AbsTol": 1E-15,
+        "RelTol": 1E-10
       },
       "OutputSchema": [
         {
@@ -2942,7 +2300,7 @@
       ],
       "Parameters": [
         {
-          "Path": "Applications|Atomoxetine - po, 20 mg, sd|Atomoxetine (Weibull, Strattera Lilly)|Application_1|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Atomoxetine - po, 20 mg, sd|Atomoxetine (Weibull, Strattera Lilly)|Application_1|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         }
@@ -3090,8 +2448,8 @@
         "Jung 2020 WT_10 - DDI - Paroxetine-Atomoxetine - po, 20 mg, sd, day 6"
       ],
       "Solver": {
-        "AbsTol": 1e-15,
-        "RelTol": 1e-10
+        "AbsTol": 1E-15,
+        "RelTol": 1E-10
       },
       "OutputSchema": [
         {
@@ -3125,42 +2483,42 @@
       ],
       "Parameters": [
         {
-          "Path": "Applications|Jung 2020 - Atomoxetine - po, 20 mg, sd @ 144h|Atomoxetine (Weibull, Strattera Lilly)|Application_1|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Jung 2020 - Atomoxetine - po, 20 mg, sd @ 144h|Atomoxetine (Weibull, Strattera Lilly)|Application_1|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         },
         {
-          "Path": "Applications|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_1|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_1|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         },
         {
-          "Path": "Applications|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_2|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_2|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         },
         {
-          "Path": "Applications|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_3|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_3|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         },
         {
-          "Path": "Applications|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_4|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_4|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         },
         {
-          "Path": "Applications|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_5|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_5|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         },
         {
-          "Path": "Applications|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_6|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_6|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         },
         {
-          "Path": "Applications|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_7|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_7|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         },
@@ -3394,8 +2752,8 @@
         "Jung 2020 WT_WT - DDI - Paroxetine-Atomoxetine - po, 20 mg, sd, day 6"
       ],
       "Solver": {
-        "AbsTol": 1e-15,
-        "RelTol": 1e-10
+        "AbsTol": 1E-15,
+        "RelTol": 1E-10
       },
       "OutputSchema": [
         {
@@ -3429,42 +2787,42 @@
       ],
       "Parameters": [
         {
-          "Path": "Applications|Jung 2020 - Atomoxetine - po, 20 mg, sd @ 144h|Atomoxetine (Weibull, Strattera Lilly)|Application_1|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Jung 2020 - Atomoxetine - po, 20 mg, sd @ 144h|Atomoxetine (Weibull, Strattera Lilly)|Application_1|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         },
         {
-          "Path": "Applications|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_1|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_1|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         },
         {
-          "Path": "Applications|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_2|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_2|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         },
         {
-          "Path": "Applications|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_3|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_3|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         },
         {
-          "Path": "Applications|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_4|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_4|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         },
         {
-          "Path": "Applications|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_5|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_5|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         },
         {
-          "Path": "Applications|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_6|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_6|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         },
         {
-          "Path": "Applications|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_7|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_7|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         },
@@ -3698,8 +3056,8 @@
         "Jung 2020 10_10 - DDI - Paroxetine-Atomoxetine - po, 20 mg, sd, day 6"
       ],
       "Solver": {
-        "AbsTol": 1e-15,
-        "RelTol": 1e-10
+        "AbsTol": 1E-15,
+        "RelTol": 1E-10
       },
       "OutputSchema": [
         {
@@ -3733,42 +3091,42 @@
       ],
       "Parameters": [
         {
-          "Path": "Applications|Jung 2020 - Atomoxetine - po, 20 mg, sd @ 144h|Atomoxetine (Weibull, Strattera Lilly)|Application_1|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Jung 2020 - Atomoxetine - po, 20 mg, sd @ 144h|Atomoxetine (Weibull, Strattera Lilly)|Application_1|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         },
         {
-          "Path": "Applications|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_1|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_1|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         },
         {
-          "Path": "Applications|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_2|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_2|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         },
         {
-          "Path": "Applications|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_3|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_3|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         },
         {
-          "Path": "Applications|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_4|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_4|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         },
         {
-          "Path": "Applications|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_5|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_5|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         },
         {
-          "Path": "Applications|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_6|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_6|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         },
         {
-          "Path": "Applications|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_7|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Jung 2020 - Paroxetine - po, 20 mg, qd, 7 days|solution|Application_7|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         },
@@ -3992,14 +3350,649 @@
       ]
     },
     {
+      "Name": "Belle 2002 - Atomoxetine - po, 20 mg, bid n=22",
+      "Model": "4Comp",
+      "ObservedData": [
+        "Belle 2002 - Atomoxetine - po, 20 mg, bid"
+      ],
+      "Solver": {
+        "AbsTol": 1E-15,
+        "RelTol": 1E-10
+      },
+      "OutputSchema": [
+        {
+          "Parameters": [
+            {
+              "Name": "Start time",
+              "Value": 0.0,
+              "Unit": "h",
+              "ValueOrigin": {
+                "Source": "Unknown"
+              }
+            },
+            {
+              "Name": "End time",
+              "Value": 198.0,
+              "Unit": "h",
+              "ValueOrigin": {
+                "Source": "Unknown"
+              }
+            },
+            {
+              "Name": "Resolution",
+              "Value": 20.0,
+              "Unit": "pts/h",
+              "ValueOrigin": {
+                "Source": "Unknown"
+              }
+            }
+          ]
+        }
+      ],
+      "Parameters": [
+        {
+          "Path": "Events|Belle 2002 - Atomoxetine - po, 20 mg, bid, 9 doses (Control)|Atomoxetine (Weibull, Strattera Lilly)|Application_1|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        },
+        {
+          "Path": "Events|Belle 2002 - Atomoxetine - po, 20 mg, bid, 9 doses (Control)|Atomoxetine (Weibull, Strattera Lilly)|Application_2|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        },
+        {
+          "Path": "Events|Belle 2002 - Atomoxetine - po, 20 mg, bid, 9 doses (Control)|Atomoxetine (Weibull, Strattera Lilly)|Application_3|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        },
+        {
+          "Path": "Events|Belle 2002 - Atomoxetine - po, 20 mg, bid, 9 doses (Control)|Atomoxetine (Weibull, Strattera Lilly)|Application_4|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        },
+        {
+          "Path": "Events|Belle 2002 - Atomoxetine - po, 20 mg, bid, 9 doses (Control)|Atomoxetine (Weibull, Strattera Lilly)|Application_5|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        },
+        {
+          "Path": "Events|Belle 2002 - Atomoxetine - po, 20 mg, bid, 9 doses (Control)|Atomoxetine (Weibull, Strattera Lilly)|Application_6|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        },
+        {
+          "Path": "Events|Belle 2002 - Atomoxetine - po, 20 mg, bid, 9 doses (Control)|Atomoxetine (Weibull, Strattera Lilly)|Application_7|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        },
+        {
+          "Path": "Events|Belle 2002 - Atomoxetine - po, 20 mg, bid, 9 doses (Control)|Atomoxetine (Weibull, Strattera Lilly)|Application_8|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        },
+        {
+          "Path": "Events|Belle 2002 - Atomoxetine - po, 20 mg, bid, 9 doses (Control)|Atomoxetine (Weibull, Strattera Lilly)|Application_9|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        }
+      ],
+      "OutputSelections": [
+        "Organism|PeripheralVenousBlood|Atomoxetine|Plasma (Peripheral Venous Blood)"
+      ],
+      "Individual": "Belle 2002, n=22",
+      "Compounds": [
+        {
+          "Name": "Atomoxetine",
+          "CalculationMethods": [
+            "Cellular partition coefficient method - Berezhkovskiy",
+            "Cellular permeability - PK-Sim Standard"
+          ],
+          "Alternatives": [
+            {
+              "AlternativeName": "LogP",
+              "GroupName": "COMPOUND_LIPOPHILICITY"
+            },
+            {
+              "AlternativeName": "Measurement",
+              "GroupName": "COMPOUND_FRACTION_UNBOUND"
+            },
+            {
+              "AlternativeName": "Optimized",
+              "GroupName": "COMPOUND_INTESTINAL_PERMEABILITY"
+            }
+          ],
+          "Processes": [
+            {
+              "MoleculeName": "CYP3A4"
+            },
+            {
+              "Name": "CYP2D6-Ring 2002 (4-hydroxylation)",
+              "MoleculeName": "CYP2D6"
+            },
+            {
+              "Name": "CYP2C19-Ring 2002",
+              "MoleculeName": "CYP2C19"
+            },
+            {
+              "Name": "Glomerular Filtration-Assumed",
+              "SystemicProcessType": "GFR"
+            }
+          ],
+          "Protocol": {
+            "Name": "Belle 2002 - Atomoxetine - po, 20 mg, bid, 9 doses (Control)",
+            "Formulations": [
+              {
+                "Name": "Atomoxetine (Weibull, Strattera Lilly)",
+                "Key": "Formulation"
+              }
+            ]
+          }
+        }
+      ],
+      "HasResults": true,
+      "IndividualAnalyses": [
+        {
+          "Axes": [
+            {
+              "Unit": "h",
+              "Dimension": "Time",
+              "Type": "X",
+              "GridLines": false,
+              "Visible": true,
+              "DefaultColor": "#FFFFFF",
+              "DefaultLineStyle": "None",
+              "Scaling": "Linear",
+              "NumberMode": "Normal"
+            },
+            {
+              "Unit": "ng/ml",
+              "Dimension": "Concentration (molar)",
+              "Type": "Y",
+              "GridLines": false,
+              "Visible": true,
+              "DefaultColor": "#FFFFFF",
+              "DefaultLineStyle": "Solid",
+              "Scaling": "Linear",
+              "NumberMode": "Normal"
+            }
+          ],
+          "Curves": [
+            {
+              "Name": "Atomoxetine-Peripheral Venous Blood-Plasma-Concentration",
+              "X": "Time",
+              "Y": "Belle 2002 - Atomoxetine - po, 20 mg, bid n=22|Organism|PeripheralVenousBlood|Atomoxetine|Plasma (Peripheral Venous Blood)",
+              "CurveOptions": {
+                "Color": "#FF0000",
+                "LegendIndex": 3
+              }
+            },
+            {
+              "Name": "Belle 2002_ATX_Control-Atomoxetine-Peripheral Venous Blood-Plasma-Measurement",
+              "X": "Belle 2002 - Atomoxetine - po, 20 mg, bid|Time",
+              "Y": "Belle 2002 - Atomoxetine - po, 20 mg, bid|ObservedData|Peripheral Venous Blood|Plasma|Atomoxetine|Measurement",
+              "CurveOptions": {
+                "Color": "#FF0000",
+                "LegendIndex": 4,
+                "LineStyle": "None",
+                "Symbol": "Circle"
+              }
+            }
+          ],
+          "Name": "Time Profile Analysis",
+          "FontAndSize": {
+            "Fonts": {
+              "AxisSize": 10,
+              "LegendSize": 8,
+              "TitleSize": 16,
+              "DescriptionSize": 12,
+              "OriginSize": 8,
+              "FontFamilyName": "Microsoft Sans Serif",
+              "WatermarkSize": 32
+            }
+          },
+          "Settings": {
+            "SideMarginsEnabled": true,
+            "LegendPosition": "None",
+            "BackColor": "#00FFFFFF",
+            "DiagramBackColor": "#FFFFFF"
+          },
+          "OriginText": "Paroxetine-Atomoxetine-DDGI\nBelle 2002 - Atomoxetine - po, 20 mg, bid n=22\n2026-07-27 08:58"
+        }
+      ],
+      "Interactions": [
+        {
+          "Name": "CYP3A4-Sauer 2004",
+          "MoleculeName": "CYP3A4",
+          "CompoundName": "Atomoxetine"
+        },
+        {
+          "Name": "CYP2D6-Sauer 2004",
+          "MoleculeName": "CYP2D6",
+          "CompoundName": "Atomoxetine"
+        }
+      ]
+    },
+    {
+      "Name": "Belle 2002 - DDI - Paroxetine-Atomoxetine - po, 20 mg, bid n=22",
+      "Model": "4Comp",
+      "ObservedData": [
+        "Belle 2002 - Paroxetine - po, 20 mg, qd",
+        "Belle 2002 - DDI - Paroxetine-Atomoxetine - po, 20 mg, bid"
+      ],
+      "Solver": {
+        "AbsTol": 1E-15,
+        "RelTol": 1E-10
+      },
+      "OutputSchema": [
+        {
+          "Parameters": [
+            {
+              "Name": "Start time",
+              "Value": 0.0,
+              "Unit": "h",
+              "ValueOrigin": {
+                "Source": "Unknown"
+              }
+            },
+            {
+              "Name": "End time",
+              "Value": 492.0,
+              "Unit": "h",
+              "ValueOrigin": {
+                "Source": "Unknown"
+              }
+            },
+            {
+              "Name": "Resolution",
+              "Value": 20.0,
+              "Unit": "pts/h",
+              "ValueOrigin": {
+                "Source": "Unknown"
+              }
+            }
+          ]
+        }
+      ],
+      "Parameters": [
+        {
+          "Path": "Events|Belle 2002 - Atomoxetine - po, 20 mg, bid, days 12-17|Atomoxetine (Weibull, Strattera Lilly)|Application_1|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        },
+        {
+          "Path": "Events|Belle 2002 - Atomoxetine - po, 20 mg, bid, days 12-17|Atomoxetine (Weibull, Strattera Lilly)|Application_10|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        },
+        {
+          "Path": "Events|Belle 2002 - Atomoxetine - po, 20 mg, bid, days 12-17|Atomoxetine (Weibull, Strattera Lilly)|Application_11|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        },
+        {
+          "Path": "Events|Belle 2002 - Atomoxetine - po, 20 mg, bid, days 12-17|Atomoxetine (Weibull, Strattera Lilly)|Application_2|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        },
+        {
+          "Path": "Events|Belle 2002 - Atomoxetine - po, 20 mg, bid, days 12-17|Atomoxetine (Weibull, Strattera Lilly)|Application_3|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        },
+        {
+          "Path": "Events|Belle 2002 - Atomoxetine - po, 20 mg, bid, days 12-17|Atomoxetine (Weibull, Strattera Lilly)|Application_4|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        },
+        {
+          "Path": "Events|Belle 2002 - Atomoxetine - po, 20 mg, bid, days 12-17|Atomoxetine (Weibull, Strattera Lilly)|Application_5|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        },
+        {
+          "Path": "Events|Belle 2002 - Atomoxetine - po, 20 mg, bid, days 12-17|Atomoxetine (Weibull, Strattera Lilly)|Application_6|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        },
+        {
+          "Path": "Events|Belle 2002 - Atomoxetine - po, 20 mg, bid, days 12-17|Atomoxetine (Weibull, Strattera Lilly)|Application_7|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        },
+        {
+          "Path": "Events|Belle 2002 - Atomoxetine - po, 20 mg, bid, days 12-17|Atomoxetine (Weibull, Strattera Lilly)|Application_8|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        },
+        {
+          "Path": "Events|Belle 2002 - Atomoxetine - po, 20 mg, bid, days 12-17|Atomoxetine (Weibull, Strattera Lilly)|Application_9|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        },
+        {
+          "Path": "Events|Belle 2002 - Paroxetine - po, 20 mg, qd, 17 days|solution|Application_1|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        },
+        {
+          "Path": "Events|Belle 2002 - Paroxetine - po, 20 mg, qd, 17 days|solution|Application_10|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        },
+        {
+          "Path": "Events|Belle 2002 - Paroxetine - po, 20 mg, qd, 17 days|solution|Application_11|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        },
+        {
+          "Path": "Events|Belle 2002 - Paroxetine - po, 20 mg, qd, 17 days|solution|Application_12|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        },
+        {
+          "Path": "Events|Belle 2002 - Paroxetine - po, 20 mg, qd, 17 days|solution|Application_13|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        },
+        {
+          "Path": "Events|Belle 2002 - Paroxetine - po, 20 mg, qd, 17 days|solution|Application_14|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        },
+        {
+          "Path": "Events|Belle 2002 - Paroxetine - po, 20 mg, qd, 17 days|solution|Application_15|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        },
+        {
+          "Path": "Events|Belle 2002 - Paroxetine - po, 20 mg, qd, 17 days|solution|Application_16|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        },
+        {
+          "Path": "Events|Belle 2002 - Paroxetine - po, 20 mg, qd, 17 days|solution|Application_17|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        },
+        {
+          "Path": "Events|Belle 2002 - Paroxetine - po, 20 mg, qd, 17 days|solution|Application_2|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        },
+        {
+          "Path": "Events|Belle 2002 - Paroxetine - po, 20 mg, qd, 17 days|solution|Application_3|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        },
+        {
+          "Path": "Events|Belle 2002 - Paroxetine - po, 20 mg, qd, 17 days|solution|Application_4|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        },
+        {
+          "Path": "Events|Belle 2002 - Paroxetine - po, 20 mg, qd, 17 days|solution|Application_5|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        },
+        {
+          "Path": "Events|Belle 2002 - Paroxetine - po, 20 mg, qd, 17 days|solution|Application_6|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        },
+        {
+          "Path": "Events|Belle 2002 - Paroxetine - po, 20 mg, qd, 17 days|solution|Application_7|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        },
+        {
+          "Path": "Events|Belle 2002 - Paroxetine - po, 20 mg, qd, 17 days|solution|Application_8|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        },
+        {
+          "Path": "Events|Belle 2002 - Paroxetine - po, 20 mg, qd, 17 days|solution|Application_9|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg"
+        },
+        {
+          "Path": "Undefined Liver|Reference concentration",
+          "Value": 1.0,
+          "Unit": "µmol/l"
+        },
+        {
+          "Path": "Undefined Liver|t1/2 (intestine)",
+          "Value": 1380.0,
+          "Unit": "min"
+        },
+        {
+          "Path": "Undefined Liver|t1/2 (liver)",
+          "Value": 2160.0,
+          "Unit": "min"
+        }
+      ],
+      "OutputSelections": [
+        "Organism|PeripheralVenousBlood|Atomoxetine|Plasma (Peripheral Venous Blood)",
+        "Organism|PeripheralVenousBlood|Paroxetine|Plasma (Peripheral Venous Blood)"
+      ],
+      "Individual": "Belle 2002, n=22",
+      "Compounds": [
+        {
+          "Name": "Atomoxetine",
+          "CalculationMethods": [
+            "Cellular partition coefficient method - Berezhkovskiy",
+            "Cellular permeability - PK-Sim Standard"
+          ],
+          "Alternatives": [
+            {
+              "AlternativeName": "LogP",
+              "GroupName": "COMPOUND_LIPOPHILICITY"
+            },
+            {
+              "AlternativeName": "Measurement",
+              "GroupName": "COMPOUND_FRACTION_UNBOUND"
+            },
+            {
+              "AlternativeName": "Optimized",
+              "GroupName": "COMPOUND_INTESTINAL_PERMEABILITY"
+            }
+          ],
+          "Processes": [
+            {
+              "MoleculeName": "CYP3A4"
+            },
+            {
+              "Name": "CYP2D6-Ring 2002 (4-hydroxylation)",
+              "MoleculeName": "CYP2D6"
+            },
+            {
+              "Name": "CYP2C19-Ring 2002",
+              "MoleculeName": "CYP2C19"
+            },
+            {
+              "Name": "Glomerular Filtration-Assumed",
+              "SystemicProcessType": "GFR"
+            }
+          ],
+          "Protocol": {
+            "Name": "Belle 2002 - Atomoxetine - po, 20 mg, bid, days 12-17",
+            "Formulations": [
+              {
+                "Name": "Atomoxetine (Weibull, Strattera Lilly)",
+                "Key": "Formulation"
+              }
+            ]
+          }
+        },
+        {
+          "Name": "Paroxetine",
+          "CalculationMethods": [
+            "Cellular partition coefficient method - Rodgers and Rowland",
+            "Cellular permeability - PK-Sim Standard"
+          ],
+          "Alternatives": [
+            {
+              "AlternativeName": "optimized",
+              "GroupName": "COMPOUND_LIPOPHILICITY"
+            },
+            {
+              "AlternativeName": "Optimized",
+              "GroupName": "COMPOUND_INTESTINAL_PERMEABILITY"
+            }
+          ],
+          "Processes": [
+            {
+              "Name": "CYP3A4-Jornil 2010",
+              "MoleculeName": "CYP3A4"
+            },
+            {
+              "Name": "CYP2D6-Jornil 2010",
+              "MoleculeName": "CYP2D6"
+            },
+            {
+              "MoleculeName": "CYP2C19"
+            },
+            {
+              "Name": "Total Hepatic Clearance-Assumption",
+              "SystemicProcessType": "Hepatic"
+            },
+            {
+              "Name": "Glomerular Filtration-Assumption",
+              "SystemicProcessType": "GFR"
+            }
+          ],
+          "Protocol": {
+            "Name": "Belle 2002 - Paroxetine - po, 20 mg, qd, 17 days",
+            "Formulations": [
+              {
+                "Name": "solution",
+                "Key": "Formulation"
+              }
+            ]
+          }
+        }
+      ],
+      "HasResults": true,
+      "IndividualAnalyses": [
+        {
+          "Axes": [
+            {
+              "Unit": "h",
+              "Dimension": "Time",
+              "Type": "X",
+              "GridLines": false,
+              "Visible": true,
+              "DefaultColor": "#FFFFFF",
+              "DefaultLineStyle": "None",
+              "Scaling": "Linear",
+              "NumberMode": "Normal"
+            },
+            {
+              "Unit": "ng/ml",
+              "Dimension": "Concentration (molar)",
+              "Type": "Y",
+              "GridLines": false,
+              "Visible": true,
+              "DefaultColor": "#FFFFFF",
+              "DefaultLineStyle": "Solid",
+              "Scaling": "Linear",
+              "NumberMode": "Normal"
+            }
+          ],
+          "Curves": [
+            {
+              "Name": "Atomoxetine-Peripheral Venous Blood-Plasma-Concentration",
+              "X": "Time",
+              "Y": "Belle 2002 - DDI - Paroxetine-Atomoxetine - po, 20 mg, bid n=22|Organism|PeripheralVenousBlood|Atomoxetine|Plasma (Peripheral Venous Blood)",
+              "CurveOptions": {
+                "Color": "#FF0000",
+                "LegendIndex": 4
+              }
+            },
+            {
+              "Name": "Paroxetine-Peripheral Venous Blood-Plasma-Concentration",
+              "X": "Time",
+              "Y": "Belle 2002 - DDI - Paroxetine-Atomoxetine - po, 20 mg, bid n=22|Organism|PeripheralVenousBlood|Paroxetine|Plasma (Peripheral Venous Blood)",
+              "CurveOptions": {
+                "Color": "#0000FF",
+                "LegendIndex": 2
+              }
+            },
+            {
+              "Name": "Belle 2002_Paroxetine-Paroxetine-Peripheral Venous Blood-Plasma-Measurement",
+              "X": "Belle 2002 - Paroxetine - po, 20 mg, qd|Time",
+              "Y": "Belle 2002 - Paroxetine - po, 20 mg, qd|ObservedData|Peripheral Venous Blood|Plasma|Paroxetine|Measurement",
+              "CurveOptions": {
+                "Color": "#0000FF",
+                "LegendIndex": 6,
+                "LineStyle": "None",
+                "Symbol": "Circle"
+              }
+            },
+            {
+              "Name": "Belle 2002_ATX_PAR_DDI-Atomoxetine-Peripheral Venous Blood-Plasma-Measurement",
+              "X": "Belle 2002 - DDI - Paroxetine-Atomoxetine - po, 20 mg, bid|Time",
+              "Y": "Belle 2002 - DDI - Paroxetine-Atomoxetine - po, 20 mg, bid|ObservedData|Peripheral Venous Blood|Plasma|Atomoxetine|Measurement",
+              "CurveOptions": {
+                "Color": "#FF0000",
+                "LegendIndex": 5,
+                "LineStyle": "None",
+                "Symbol": "Circle"
+              }
+            }
+          ],
+          "Name": "Time Profile Analysis",
+          "FontAndSize": {
+            "Fonts": {
+              "AxisSize": 10,
+              "LegendSize": 8,
+              "TitleSize": 16,
+              "DescriptionSize": 12,
+              "OriginSize": 8,
+              "FontFamilyName": "Microsoft Sans Serif",
+              "WatermarkSize": 32
+            }
+          },
+          "Settings": {
+            "SideMarginsEnabled": true,
+            "LegendPosition": "None",
+            "BackColor": "#00FFFFFF",
+            "DiagramBackColor": "#FFFFFF"
+          },
+          "OriginText": "Paroxetine-Atomoxetine-DDGI\nBelle 2002 - DDI - Paroxetine-Atomoxetine - po, 20 mg, bid n=22\n2026-07-27 08:59"
+        }
+      ],
+      "Interactions": [
+        {
+          "Name": "CYP3A4-Sauer 2004",
+          "MoleculeName": "CYP3A4",
+          "CompoundName": "Atomoxetine"
+        },
+        {
+          "Name": "CYP2D6-Sauer 2004",
+          "MoleculeName": "CYP2D6",
+          "CompoundName": "Atomoxetine"
+        },
+        {
+          "Name": "CYP3A4-Obach 2007",
+          "MoleculeName": "CYP3A4",
+          "CompoundName": "Paroxetine"
+        },
+        {
+          "Name": "CYP2D6-Obach, 2007",
+          "MoleculeName": "CYP2D6",
+          "CompoundName": "Paroxetine"
+        }
+      ]
+    },
+    {
       "Name": "Todor 2015  - Atomoxetine - po, 25 mg, sd n=22",
       "Model": "4Comp",
       "ObservedData": [
         "Todor 2015  - Atomoxetine - po, 25 mg, sd"
       ],
       "Solver": {
-        "AbsTol": 1e-15,
-        "RelTol": 1e-10
+        "AbsTol": 1E-15,
+        "RelTol": 1E-10
       },
       "OutputSchema": [
         {
@@ -4033,7 +4026,7 @@
       ],
       "Parameters": [
         {
-          "Path": "Applications|Atomoxetine - po, 25 mg, sd|Atomoxetine (Weibull, Strattera Lilly)|Application_1|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Atomoxetine - po, 25 mg, sd|Atomoxetine (Weibull, Strattera Lilly)|Application_1|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         }
@@ -4068,7 +4061,7 @@
               "MoleculeName": "CYP3A4"
             },
             {
-              "Name": "CYP2D6-Ring 2001 (4-hydroxylation)",
+              "Name": "CYP2D6-Ring 2002 (4-hydroxylation)",
               "MoleculeName": "CYP2D6"
             },
             {
@@ -4158,7 +4151,7 @@
             "BackColor": "#00FFFFFF",
             "DiagramBackColor": "#FFFFFF"
           },
-          "OriginText": "Paroxetine-Atomoxetine-DDI\nTodor 2015  - Atomoxetine - po, 25 mg, sd n=22\n2024-04-24 15:46"
+          "OriginText": "Paroxetine-Atomoxetine-DDGI\nTodor 2015  - Atomoxetine - po, 25 mg, sd n=22\n2026-07-27 09:45"
         }
       ],
       "Interactions": [
@@ -4181,8 +4174,8 @@
         "Todor 2015 - DDI - Paroxetine-Atomoxetine - po, 25 mg, sd, day 6"
       ],
       "Solver": {
-        "AbsTol": 1e-15,
-        "RelTol": 1e-10
+        "AbsTol": 1E-15,
+        "RelTol": 1E-10
       },
       "OutputSchema": [
         {
@@ -4216,47 +4209,47 @@
       ],
       "Parameters": [
         {
-          "Path": "Applications|Todor 2015 - Atomoxetine - po, 25 mg, sd @ 120h|Atomoxetine (Weibull, Strattera Lilly)|Application_1|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Todor 2015 - Atomoxetine - po, 25 mg, sd @ 120h|Atomoxetine (Weibull, Strattera Lilly)|Application_1|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         },
         {
-          "Path": "Applications|Todor 2015 - Paroxetine - po, 20 mg, bid/qd, 6 days|solution|Application_1|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Todor 2015 - Paroxetine - po, 20 mg, bid/qd, 6 days|solution|Application_1|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         },
         {
-          "Path": "Applications|Todor 2015 - Paroxetine - po, 20 mg, bid/qd, 6 days|solution|Application_2|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Todor 2015 - Paroxetine - po, 20 mg, bid/qd, 6 days|solution|Application_2|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         },
         {
-          "Path": "Applications|Todor 2015 - Paroxetine - po, 20 mg, bid/qd, 6 days|solution|Application_3|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Todor 2015 - Paroxetine - po, 20 mg, bid/qd, 6 days|solution|Application_3|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         },
         {
-          "Path": "Applications|Todor 2015 - Paroxetine - po, 20 mg, bid/qd, 6 days|solution|Application_4|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Todor 2015 - Paroxetine - po, 20 mg, bid/qd, 6 days|solution|Application_4|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         },
         {
-          "Path": "Applications|Todor 2015 - Paroxetine - po, 20 mg, bid/qd, 6 days|solution|Application_5|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Todor 2015 - Paroxetine - po, 20 mg, bid/qd, 6 days|solution|Application_5|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         },
         {
-          "Path": "Applications|Todor 2015 - Paroxetine - po, 20 mg, bid/qd, 6 days|solution|Application_6|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Todor 2015 - Paroxetine - po, 20 mg, bid/qd, 6 days|solution|Application_6|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         },
         {
-          "Path": "Applications|Todor 2015 - Paroxetine - po, 20 mg, bid/qd, 6 days|solution|Application_7|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Todor 2015 - Paroxetine - po, 20 mg, bid/qd, 6 days|solution|Application_7|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         },
         {
-          "Path": "Applications|Todor 2015 - Paroxetine - po, 20 mg, bid/qd, 6 days|solution|Application_8|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Todor 2015 - Paroxetine - po, 20 mg, bid/qd, 6 days|solution|Application_8|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg"
         },
@@ -4307,7 +4300,7 @@
               "MoleculeName": "CYP3A4"
             },
             {
-              "Name": "CYP2D6-Ring 2001 (4-hydroxylation)",
+              "Name": "CYP2D6-Ring 2002 (4-hydroxylation)",
               "MoleculeName": "CYP2D6"
             },
             {
@@ -4453,7 +4446,7 @@
             "BackColor": "#00FFFFFF",
             "DiagramBackColor": "#FFFFFF"
           },
-          "OriginText": "Paroxetine-Atomoxetine-DDI\nTodor 2015 - DDI - Paroxetine-Atomoxetine - po, 25 mg, sd, day 6 n=22\n2024-04-24 15:48"
+          "OriginText": "Paroxetine-Atomoxetine-DDGI\nTodor 2015 - DDI - Paroxetine-Atomoxetine - po, 25 mg, sd, day 6 n=22\n2026-07-27 09:46"
         }
       ],
       "Interactions": [
@@ -4486,19 +4479,23 @@
       "ExtendedProperties": [
         {
           "Name": "Molecule",
-          "Value": "Atomoxetine"
+          "Value": "Atomoxetine",
+          "Type": "String"
         },
         {
           "Name": "Species",
-          "Value": "Human"
+          "Value": "Human",
+          "Type": "String"
         },
         {
           "Name": "Organ",
-          "Value": "Peripheral Venous Blood"
+          "Value": "Peripheral Venous Blood",
+          "Type": "String"
         },
         {
           "Name": "Compartment",
-          "Value": "Plasma"
+          "Value": "Plasma",
+          "Type": "String"
         }
       ],
       "Columns": [
@@ -4592,19 +4589,23 @@
       "ExtendedProperties": [
         {
           "Name": "Molecule",
-          "Value": "Atomoxetine"
+          "Value": "Atomoxetine",
+          "Type": "String"
         },
         {
           "Name": "Species",
-          "Value": "Human"
+          "Value": "Human",
+          "Type": "String"
         },
         {
           "Name": "Organ",
-          "Value": "Peripheral Venous Blood"
+          "Value": "Peripheral Venous Blood",
+          "Type": "String"
         },
         {
           "Name": "Compartment",
-          "Value": "Plasma"
+          "Value": "Plasma",
+          "Type": "String"
         }
       ],
       "Columns": [
@@ -4710,19 +4711,23 @@
       "ExtendedProperties": [
         {
           "Name": "Molecule",
-          "Value": "Paroxetine_"
+          "Value": "Paroxetine_",
+          "Type": "String"
         },
         {
           "Name": "Species",
-          "Value": "Human"
+          "Value": "Human",
+          "Type": "String"
         },
         {
           "Name": "Organ",
-          "Value": "Peripheral Venous Blood"
+          "Value": "Peripheral Venous Blood",
+          "Type": "String"
         },
         {
           "Name": "Compartment",
-          "Value": "Plasma"
+          "Value": "Plasma",
+          "Type": "String"
         }
       ],
       "Columns": [
@@ -4813,19 +4818,23 @@
       "ExtendedProperties": [
         {
           "Name": "Molecule",
-          "Value": "Atomoxetine"
+          "Value": "Atomoxetine",
+          "Type": "String"
         },
         {
           "Name": "Species",
-          "Value": "Human"
+          "Value": "Human",
+          "Type": "String"
         },
         {
           "Name": "Organ",
-          "Value": "Peripheral Venous Blood"
+          "Value": "Peripheral Venous Blood",
+          "Type": "String"
         },
         {
           "Name": "Compartment",
-          "Value": "Plasma"
+          "Value": "Plasma",
+          "Type": "String"
         }
       ],
       "Columns": [
@@ -4919,19 +4928,23 @@
       "ExtendedProperties": [
         {
           "Name": "Molecule",
-          "Value": "Atomoxetine"
+          "Value": "Atomoxetine",
+          "Type": "String"
         },
         {
           "Name": "Species",
-          "Value": "Human"
+          "Value": "Human",
+          "Type": "String"
         },
         {
           "Name": "Organ",
-          "Value": "Peripheral Venous Blood"
+          "Value": "Peripheral Venous Blood",
+          "Type": "String"
         },
         {
           "Name": "Compartment",
-          "Value": "Plasma"
+          "Value": "Plasma",
+          "Type": "String"
         }
       ],
       "Columns": [
@@ -5025,19 +5038,23 @@
       "ExtendedProperties": [
         {
           "Name": "Molecule",
-          "Value": "Atomoxetine"
+          "Value": "Atomoxetine",
+          "Type": "String"
         },
         {
           "Name": "Species",
-          "Value": "Human"
+          "Value": "Human",
+          "Type": "String"
         },
         {
           "Name": "Organ",
-          "Value": "Peripheral Venous Blood"
+          "Value": "Peripheral Venous Blood",
+          "Type": "String"
         },
         {
           "Name": "Compartment",
-          "Value": "Plasma"
+          "Value": "Plasma",
+          "Type": "String"
         }
       ],
       "Columns": [
@@ -5128,19 +5145,23 @@
       "ExtendedProperties": [
         {
           "Name": "Molecule",
-          "Value": "Atomoxetine"
+          "Value": "Atomoxetine",
+          "Type": "String"
         },
         {
           "Name": "Species",
-          "Value": "Human"
+          "Value": "Human",
+          "Type": "String"
         },
         {
           "Name": "Organ",
-          "Value": "Peripheral Venous Blood"
+          "Value": "Peripheral Venous Blood",
+          "Type": "String"
         },
         {
           "Name": "Compartment",
-          "Value": "Plasma"
+          "Value": "Plasma",
+          "Type": "String"
         }
       ],
       "Columns": [
@@ -5234,19 +5255,23 @@
       "ExtendedProperties": [
         {
           "Name": "Molecule",
-          "Value": "Atomoxetine"
+          "Value": "Atomoxetine",
+          "Type": "String"
         },
         {
           "Name": "Species",
-          "Value": "Human"
+          "Value": "Human",
+          "Type": "String"
         },
         {
           "Name": "Organ",
-          "Value": "Peripheral Venous Blood"
+          "Value": "Peripheral Venous Blood",
+          "Type": "String"
         },
         {
           "Name": "Compartment",
-          "Value": "Plasma"
+          "Value": "Plasma",
+          "Type": "String"
         }
       ],
       "Columns": [
@@ -5346,19 +5371,23 @@
       "ExtendedProperties": [
         {
           "Name": "Molecule",
-          "Value": "Atomoxetine"
+          "Value": "Atomoxetine",
+          "Type": "String"
         },
         {
           "Name": "Species",
-          "Value": "Human"
+          "Value": "Human",
+          "Type": "String"
         },
         {
           "Name": "Organ",
-          "Value": "Peripheral Venous Blood"
+          "Value": "Peripheral Venous Blood",
+          "Type": "String"
         },
         {
           "Name": "Compartment",
-          "Value": "Plasma"
+          "Value": "Plasma",
+          "Type": "String"
         }
       ],
       "Columns": [
@@ -5452,19 +5481,23 @@
       "ExtendedProperties": [
         {
           "Name": "Molecule",
-          "Value": "Atomoxetine"
+          "Value": "Atomoxetine",
+          "Type": "String"
         },
         {
           "Name": "Species",
-          "Value": "Human"
+          "Value": "Human",
+          "Type": "String"
         },
         {
           "Name": "Organ",
-          "Value": "Peripheral Venous Blood"
+          "Value": "Peripheral Venous Blood",
+          "Type": "String"
         },
         {
           "Name": "Compartment",
-          "Value": "Plasma"
+          "Value": "Plasma",
+          "Type": "String"
         }
       ],
       "Columns": [
@@ -5558,19 +5591,23 @@
       "ExtendedProperties": [
         {
           "Name": "Molecule",
-          "Value": "Atomoxetine"
+          "Value": "Atomoxetine",
+          "Type": "String"
         },
         {
           "Name": "Species",
-          "Value": "Human"
+          "Value": "Human",
+          "Type": "String"
         },
         {
           "Name": "Organ",
-          "Value": "Peripheral Venous Blood"
+          "Value": "Peripheral Venous Blood",
+          "Type": "String"
         },
         {
           "Name": "Compartment",
-          "Value": "Plasma"
+          "Value": "Plasma",
+          "Type": "String"
         }
       ],
       "Columns": [
@@ -5665,16 +5702,16 @@
       "Name": "paroxetine ddi",
       "Classifiables": [
         "Belle 2002 - Atomoxetine - po, 20 mg, bid",
-        "Belle 2002 - Paroxetine - po, 20 mg, qd",
         "Belle 2002 - DDI - Paroxetine-Atomoxetine - po, 20 mg, bid",
+        "Belle 2002 - Paroxetine - po, 20 mg, qd",
         "Jung 2020 10_10 - Atomoxetine - po, 20 mg, sd",
         "Jung 2020 WT_10 - Atomoxetine - po, 20 mg, sd",
         "Jung 2020 WT_WT - Atomoxetine - po, 20 mg, sd",
         "Todor 2015  - Atomoxetine - po, 25 mg, sd",
-        "Jung 2020 WT_WT - DDI - Paroxetine-Atomoxetine - po, 20 mg, sd, day 6",
-        "Jung 2020 WT_10 - DDI - Paroxetine-Atomoxetine - po, 20 mg, sd, day 6",
+        "Todor 2015 - DDI - Paroxetine-Atomoxetine - po, 25 mg, sd, day 6",
         "Jung 2020 10_10 - DDI - Paroxetine-Atomoxetine - po, 20 mg, sd, day 6",
-        "Todor 2015 - DDI - Paroxetine-Atomoxetine - po, 25 mg, sd, day 6"
+        "Jung 2020 WT_10 - DDI - Paroxetine-Atomoxetine - po, 20 mg, sd, day 6",
+        "Jung 2020 WT_WT - DDI - Paroxetine-Atomoxetine - po, 20 mg, sd, day 6"
       ]
     }
   ],
@@ -5682,14 +5719,14 @@
     {
       "Name": "paroxetine ddi",
       "Classifiables": [
+        "Jung 2020 WT_WT - Atomoxetine - po, 20 mg, sd n=10",
+        "Jung 2020 WT_10 - Atomoxetine - po, 20 mg, sd n=9",
+        "Jung 2020 10_10 - Atomoxetine - po, 20 mg, sd n=7",
+        "Jung 2020 WT_10 - DDI - Paroxetine-Atomoxetine - po, 20 mg, sd, day 6 n=9",
+        "Jung 2020 WT_WT - DDI - Paroxetine-Atomoxetine - po, 20 mg, sd, day 6 n=10",
+        "Jung 2020 10_10 - DDI - Paroxetine-Atomoxetine - po, 20 mg, sd, day 6 n=7",
         "Belle 2002 - Atomoxetine - po, 20 mg, bid n=22",
         "Belle 2002 - DDI - Paroxetine-Atomoxetine - po, 20 mg, bid n=22",
-        "Jung 2020 10_10 - Atomoxetine - po, 20 mg, sd n=7",
-        "Jung 2020 10_10 - DDI - Paroxetine-Atomoxetine - po, 20 mg, sd, day 6 n=7",
-        "Jung 2020 WT_10 - Atomoxetine - po, 20 mg, sd n=9",
-        "Jung 2020 WT_10 - DDI - Paroxetine-Atomoxetine - po, 20 mg, sd, day 6 n=9",
-        "Jung 2020 WT_WT - Atomoxetine - po, 20 mg, sd n=10",
-        "Jung 2020 WT_WT - DDI - Paroxetine-Atomoxetine - po, 20 mg, sd, day 6 n=10",
         "Todor 2015  - Atomoxetine - po, 25 mg, sd n=22",
         "Todor 2015 - DDI - Paroxetine-Atomoxetine - po, 25 mg, sd, day 6 n=22"
       ]
